@@ -1,24 +1,24 @@
-# Состояние проекта
+# Project status
 
-Актуально на: 2026-12-13, сверены правила в `e9c89e5` в `main`. Сводка по проекту от 2026-12-05.
+As of 2026-12-26, checked `main` through `d88b07a`. Rules previously checked on 2026-12-13 at `e9c89e5`. Project summary dated 2026-12-05.
 
-## Направления
+## Workstreams
 
-| Направление | Статус | Следующий шаг | Подробности |
+| Workstream | Status | Next step | Details |
 | --- | --- | --- | --- |
-| Личный учебник ЕГЭ | ждёт решения | Выбрать первый предмет. Решить, подключать ли учебные промпты. Сначала идёт общий учебник «Шаг в будущее» в `ddphys/textbook`. | [видение](docs/vision.md), [черновики промптов](docs/drafts/chatgpt-prompts/README.md) |
+| Personal EGE textbook | awaiting decision | The shared textbook “Step into the Future” in `ddphys/textbook` comes first. Choose the first subject and decide whether to activate the study prompts. | [Vision](docs/vision.md), [draft prompts](docs/drafts/chatgpt-prompts/README.md) |
 
-## Незавершённое в Git
+## Unmerged work in Git
 
-Нет.
+None.
 
-## Ждёт решения владельца
+## Awaiting owner decisions
 
-- С какого предмета начать.
-- Подключать ли черновики учебных промптов (04–07) как команды.
-- Технология страниц и 3D: общая с `ddphys/textbook`.
-- Оставить ли репозиторий публичным: учебник личный.
+- Which subject to start with.
+- Whether to activate draft study prompts 04–07 as commands.
+- Which technology to share with `ddphys/textbook` for pages and 3D.
+- Whether to keep the repository public given the textbook’s personal use.
 
-## Следующий шаг
+## Next step
 
-После прототипа в `ddphys/textbook` выбрать предмет и сделать первое вечернее занятие.
+After the `ddphys/textbook` prototype, choose a subject and create the first evening lesson.

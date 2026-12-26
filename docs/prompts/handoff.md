@@ -1,14 +1,14 @@
-# Передача работы между сессиями
+# Hand off work between sessions
 
-## «Передаю»
+## Sending
 
-1. Обнови `STATE.md` по правилам из `AGENTS.md`: строка «Актуально на», статус своего направления, «Незавершённое в Git», «Следующий шаг». Если вопрос остался открытым, укажи, где возникла трудность, что уже изменили и как понять, помогло ли это.
-2. Закоммить и отправь в рабочую ветку. Проверь на GitHub, что коммит виден. Если остались неотправленные локальные правки, перечисли их и скажи, как их передать.
-3. Заверши сообщением для нового чата: «Принять контекст. Репозиторий <владелец/репозиторий>, ветка <ветка>, STATE.md: <ссылка>. Следующий шаг — <действие>». Если записать на GitHub не удалось, вставь содержимое сводки прямо в сообщение.
+1. Follow `AGENTS.md` to update “As of”, your workstream’s status, “Unmerged work in Git” and “Next step” in `STATE.md`. For any open issue, describe where you got stuck, what changed and how to tell whether it helped.
+2. Commit and push to the working branch. Verify the commit on GitHub. List any unpushed local edits and explain how to transfer them.
+3. End with a message for the new chat. Use `Accept context. Repository <owner/repository>, branch <branch>, STATE.md: <link>. Next step — <action>.` If you could not save to GitHub, paste the summary into the message.
 
-## «Принимаю»
+## Receiving
 
-1. Открой `AGENTS.md` и `STATE.md` в указанной ветке.
-2. Сверь строку «Актуально на» с историей Git. Проверь ветки и PR из раздела «Незавершённое в Git».
-3. Сообщи, можно ли продолжать со «Следующего шага», что изменилось с момента передачи и чего не хватает (конкретный файл, правка или проверка).
-4. Продолжай работу, только когда пользователь об этом попросит. Перед продолжением сверь, что уже сделано и в чём ещё есть сомнения.
+1. Open `AGENTS.md` and `STATE.md` on the specified branch.
+2. Check “As of” against Git history. Verify the branches and PRs under “Unmerged work in Git”.
+3. Report whether you can resume at “Next step”, what changed since the handoff and exactly which file, edit or check is missing.
+4. Resume only when the user asks. First confirm what is done and what remains uncertain.

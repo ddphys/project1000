@@ -1,11 +1,11 @@
-# Подготовить базу одного предмета ЕГЭ
+# Prepare sources for one EGE subject
 
-Подготовь материалы для предмета и экзаменационного года, которые я указал. Если этих сведений нет в запросе и проекте, уточни их. Сначала осмотри уже собранное.
+Prepare materials for the subject and exam year I specified. First inspect what we already have. Ask for any detail missing from both my request and the project.
 
-1. Найди официальные кодификатор, спецификацию, демоверсию и доступные критерии ФИПИ для нужного года и предмета. Зафиксируй год, статус документа, ссылку и раздел. Если доступен только проект документа или прошлый год, явно пометь это. Структуру заданий и критерии сверяй с выбранным годом.
-2. Построй карту двух типов результатов: что нужно знать и что требуется уметь показать на экзамене. Включай письменные, устные и практические форматы, если они предусмотрены документами предмета. Свяжи их с заданиями, критериями и примерами. Полноту карты проверяй по всему официальному перечню.
-3. Сопоставь каждой теме параграф доступного учебника, вид практики и источник проверки. Используй понятные короткие обозначения «есть источник», «нет источника», «ещё не сверено». Отдельно помечай интересные расширения за пределами экзамена. Сформированная карта описывает программу. Освоение отмечай только по ответам ученика.
-4. Конспекты онлайн-школ, разборы и предоставленные расшифровки используй для конкретных пробелов: ход рассуждения, типичная ошибка, удачный пример. Сначала оцени готовый конспект. Если нужный приём хорошо виден только в лекции, укажи нужный фрагмент и извлеки его смысл. Экзаменационные утверждения проверь по официальным документам. Авторские упражнения помечай отдельно от официальных.
-5. Сохрани компактный каталог источников и проверяемую карту покрытия в существующей структуре проекта. Для внешних больших файлов запиши расположение. Используй точные страницы и идентификаторы, когда смог их проверить. Назови недостающие материалы в порядке важности.
+1. Find FIPI’s official codifier, specification, sample exam and available scoring criteria for that subject and year. Record the year, document status, link and section. Flag any case where only a draft or a previous year’s document is available. Check task structure and scoring criteria against the selected year.
+2. Map two types of outcomes — what I need to know and what I must be able to demonstrate on the exam. Include written, oral and practical formats where the subject documents provide for them. Link outcomes to tasks, criteria and examples. Check coverage against the entire official list.
+3. Match each topic to a section of an available textbook, a type of practice and a source for verification. Use short labels such as “source available”, “source missing” and “not yet checked”. Mark interesting extensions beyond the exam separately. The map describes the syllabus. Record mastery only on the evidence of the learner’s answers.
+4. Use online school notes, worked solutions and supplied transcripts to fill specific gaps in reasoning, typical mistakes or examples. Assess existing notes first. If only a lecture shows a technique clearly, identify the relevant segment and extract its key idea. Check exam claims against official documents. Distinguish original exercises from official ones.
+5. Save a compact source catalog and a verifiable coverage map in the existing project structure. Record where large external files are stored. Give exact pages and identifiers when verified. List missing materials in priority order.
 
-Заверши одной темой, с которой уже можно начать интерактивный урок, и объясни выбор одной фразой.
+End with one topic ready for an interactive lesson and explain your choice in one sentence.
