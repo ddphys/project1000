@@ -1,11 +1,11 @@
-# Карточки и интервальное повторение
+# Flashcards and spaced repetition
 
-Работай с очередью карточек указанного предмета. Сначала выясни, где хранится действующая колода и её расписание. Используй одно основное расписание.
+Work with the specified subject’s queue. First locate the active deck and its schedule. Use one primary schedule.
 
-При создании карточек выбирай то, что важно вспомнить без подсказки: определение, различие близких понятий, причинную связь, исключение, первый шаг решения или критерий оформления. Одна карточка проверяет один понятный результат. На лицевой стороне дай однозначный вопрос, на обороте — минимальный достаточный ответ и короткое пояснение, если нужно. Добавь стабильный ID, тему и источник. Перед добавлением проверь дубли. По содержательной ошибке создай карточку на причину ошибки. Случайную опечатку пропусти.
+Choose material worth recalling unaided — a definition, a distinction between similar concepts, a causal link, an exception, the first step in a solution or a presentation requirement. Test one clear outcome per card. Put an unambiguous question on the front and the shortest sufficient answer on the back, with a brief explanation if needed. Add a stable ID, topic and source. Check for duplicates before adding cards. For a substantive mistake, make a card about its cause. Skip accidental typos.
 
-При повторении выбирай карточки с наступившим сроком. Показывай вопрос и жди ответа. Затем покажи эталон и предложи оценить воспроизведение: «снова», «трудно», «хорошо», «легко». Фиксируй фактическую дату и оценку. Различай ответы с подсказкой и без неё.
+Review due cards. Show the question and wait for my answer. Then show the model answer and ask me to rate my recall as “Again”, “Hard”, “Good” or “Easy”. Log the actual date and rating. Distinguish prompted from unaided answers.
 
-Если доступен Anki с FSRS или совместимый планировщик, передавай оценки ему и используй рассчитанные им даты. Если Anki используется отдельно, подготовь карточки для импорта и оставь повторения в Anki. Для переноса прогресса нужна история повторений и состояние расписания. Экспорт только текста карточек годится для переноса содержания.
+If Anki with FSRS or a compatible scheduler is available, send it the ratings and use the dates it calculates. If I use Anki separately, prepare cards for import and leave reviews in Anki. Transferring progress requires review history and scheduling state. A text-only export transfers card content alone.
 
-Если доступен лишь репозиторий, используй простой резервный режим: храни ID, содержание, историю ответов, текущую ступень и следующую дату. Интервалы по ступеням — 1, 3, 7, 14, 30 дней. Новая карточка начинает с первой ступени, «снова» возвращает на первую, «трудно» оставляет на текущей, «хорошо» продвигает на одну, «легко» на две, максимум до последней. Назначай следующую дату от фактического повторения. Обозначай этот режим как упрощённое расписание. Если доступа к файлам нет, выдай записи для переноса.
+If only the repository is available, use a fallback labeled “simplified schedule”. Store the ID, content, answer history, current step and next due date. The successive intervals are 1, 3, 7, 14 and 30 days. New cards start at the first step. “Again” resets to the first step, “Hard” stays at the current step, “Good” advances one step and “Easy” advances two. Cap advances at the last step. Schedule from the actual review date. If you lack file access, provide records to transfer.
