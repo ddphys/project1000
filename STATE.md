@@ -1,26 +1,28 @@
 # Состояние проекта
 
-Правила языка проверены 28.12.2026 относительно `main` на `2b8e3bf6`. См. [инструкции](AGENTS.md).
+Инструкции на 28.12.2026 сверены с `2021df13`. См. [правила проекта](AGENTS.md). Сведения о содержании ниже сохраняют даты исходных проверок.
 
-As of 2026-12-26, checked `main` through `d88b07a`. Rules previously checked on 2026-12-13 at `e9c89e5`. Project summary dated 2026-12-05.
+Сводка от 05.12.2026. Проверки правил от 13.12.2026 и 26.12.2026 относились к `e9c89e5` и `d88b07a`.
 
-## Workstreams
+<a id="workstreams"></a>
+## Направления
 
-| Workstream | Status | Next step | Details |
-| --- | --- | --- | --- |
-| Personal EGE textbook | awaiting decision | The shared textbook “Step into the Future” in `ddphys/textbook` comes first. Choose the first subject and decide whether to activate the study prompts. | [Vision](docs/vision.md), [draft prompts](docs/drafts/chatgpt-prompts/README.md) |
+**Личный учебник ЕГЭ** — `awaiting decision`. В приоритете общий задачник «Шаг в будущее» в `ddphys/textbook`. См. [замысел](docs/vision.md) и [черновики заданий](docs/drafts/chatgpt-prompts/README.md).
 
-## Unmerged work in Git
+<a id="unmerged-work-in-git"></a>
+## Незавершённая работа в Git
 
-None.
+По предыдущей сводке нет.
 
-## Awaiting owner decisions
+<a id="awaiting-owner-decisions"></a>
+## Решения владельца
 
-- Which subject to start with.
-- Whether to activate draft study prompts 04–07 as commands.
-- Which technology to share with `ddphys/textbook` for pages and 3D.
-- Whether to keep the repository public given the textbook’s personal use.
+- С какого предмета начать.
+- Активировать ли черновики 04–07 как команды.
+- Какую технологию для страниц и 3D использовать совместно с `ddphys/textbook`.
+- Оставлять ли личный учебник в открытом репозитории.
 
-## Next step
+<a id="next-step"></a>
+## Следующий шаг
 
-After the `ddphys/textbook` prototype, choose a subject and create the first evening lesson.
+После прототипа `ddphys/textbook` выбрать предмет и подготовить первый вечерний урок.
