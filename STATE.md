@@ -1,4 +1,6 @@
-# Project status
+# Состояние проекта
+
+Правила языка проверены 28.12.2026 относительно `main` на `2b8e3bf6`. См. [инструкции](AGENTS.md).
 
 As of 2026-12-26, checked `main` through `d88b07a`. Rules previously checked on 2026-12-13 at `e9c89e5`. Project summary dated 2026-12-05.
 
